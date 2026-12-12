@@ -1,11 +1,11 @@
 {
   "apiBase": "https://safe-epson-together-notifications.trycloudflare.com",
-  "updatedAt": "2026-12-12 10:04:11",
+  "updatedAt": "2026-12-12 10:07:27",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
       "apiBase": "https://safe-epson-together-notifications.trycloudflare.com",
-      "updatedAt": "2026-12-12 10:04:11"
+      "updatedAt": "2026-12-12 10:07:27"
     }
   }
 }
