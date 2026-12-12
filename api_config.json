@@ -1,4 +1,11 @@
 {
-  "apiBase": "https://clock-paragraph-screensavers-feet.trycloudflare.com",
-  "updatedAt": "2026-12-12 09:20:13"
+  "apiBase": "https://safe-epson-together-notifications.trycloudflare.com",
+  "updatedAt": "2026-12-12 10:04:11",
+  "host": "Rainpsy",
+  "endpoints": {
+    "Rainpsy": {
+      "apiBase": "https://safe-epson-together-notifications.trycloudflare.com",
+      "updatedAt": "2026-12-12 10:04:11"
+    }
+  }
 }
