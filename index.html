@@ -544,11 +544,48 @@
   let ACTIVE_PIN = '';
   try { ACTIVE_PIN = localStorage.getItem('amway_mob_pin') || ''; } catch (e) {}
 
+  async function _probeEndpoint(base) {
+    const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 3000) : null;
+    try {
+      const r = await fetch(base + '/api/chat_read?pin=0', {
+        cache: 'no-store',
+        signal: ctrl ? ctrl.signal : undefined,
+      });
+      return r.status < 500;
+    } catch (e) {
+      return false;
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  }
+
   async function loadApiConfig() {
     const r = await fetch('./api_config.json?t=' + Date.now(), { cache: 'no-store' });
     if (!r.ok) throw new Error('연결 설정 파일을 불러올 수 없습니다');
     const cfg = await r.json();
-    API_BASE = String(cfg.apiBase || '').replace(/\/+$/, '');
+    const candidates = [];
+    if (cfg && cfg.endpoints && typeof cfg.endpoints === 'object') {
+      const entries = Object.values(cfg.endpoints)
+        .filter(v => v && v.apiBase)
+        .sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')));
+      for (const item of entries) {
+        const u = String(item.apiBase).replace(/\/+$/, '');
+        if (u && !candidates.includes(u)) candidates.push(u);
+      }
+    }
+    const fallback = String((cfg && cfg.apiBase) || '').replace(/\/+$/, '');
+    if (fallback && !candidates.includes(fallback)) candidates.push(fallback);
+
+    if (candidates.length > 1) {
+      for (const u of candidates) {
+        if (await _probeEndpoint(u)) {
+          API_BASE = u;
+          return API_BASE;
+        }
+      }
+    }
+    API_BASE = candidates[0] || '';
     return API_BASE;
   }
 
