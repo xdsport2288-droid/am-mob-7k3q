@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://bedford-requesting-symposium-pilot.trycloudflare.com",
-  "updatedAt": "2026-12-14 11:50:36",
+  "apiBase": "https://utility-postal-emma-phillips.trycloudflare.com",
+  "updatedAt": "2026-12-14 12:55:20",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://bedford-requesting-symposium-pilot.trycloudflare.com",
-      "updatedAt": "2026-12-14 11:50:36"
+      "apiBase": "https://utility-postal-emma-phillips.trycloudflare.com",
+      "updatedAt": "2026-12-14 12:55:20"
     }
   }
 }
