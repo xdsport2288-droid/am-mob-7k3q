@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://blast-pathology-contract-rider.trycloudflare.com",
-  "updatedAt": "2026-12-15 13:40:16",
+  "apiBase": "https://clips-vegas-shop-capitol.trycloudflare.com",
+  "updatedAt": "2026-12-15 18:22:54",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://blast-pathology-contract-rider.trycloudflare.com",
-      "updatedAt": "2026-12-15 13:40:16"
+      "apiBase": "https://clips-vegas-shop-capitol.trycloudflare.com",
+      "updatedAt": "2026-12-15 18:22:54"
     }
   }
 }
