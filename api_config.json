@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://psychological-idle-gras-graham.trycloudflare.com",
-  "updatedAt": "2026-12-16 09:09:03",
+  "apiBase": "https://announcements-carnival-polymer-persons.trycloudflare.com",
+  "updatedAt": "2026-12-16 10:10:00",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://psychological-idle-gras-graham.trycloudflare.com",
-      "updatedAt": "2026-12-16 09:09:03"
+      "apiBase": "https://announcements-carnival-polymer-persons.trycloudflare.com",
+      "updatedAt": "2026-12-16 10:10:00"
     }
   }
 }
