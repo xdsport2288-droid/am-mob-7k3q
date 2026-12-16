@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://api.trycloudflare.com",
-  "updatedAt": "2026-12-16 10:23:28",
+  "apiBase": "https://campaign-zus-src-join.trycloudflare.com",
+  "updatedAt": "2026-12-16 10:24:00",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://api.trycloudflare.com",
-      "updatedAt": "2026-12-16 10:23:28"
+      "apiBase": "https://campaign-zus-src-join.trycloudflare.com",
+      "updatedAt": "2026-12-16 10:24:00"
     }
   }
 }
