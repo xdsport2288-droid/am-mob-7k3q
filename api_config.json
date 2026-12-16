@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://trainers-difficulties-llp-deposits.trycloudflare.com",
-  "updatedAt": "2026-12-16 10:19:57",
+  "apiBase": "https://api.trycloudflare.com",
+  "updatedAt": "2026-12-16 10:23:28",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://trainers-difficulties-llp-deposits.trycloudflare.com",
-      "updatedAt": "2026-12-16 10:19:57"
+      "apiBase": "https://api.trycloudflare.com",
+      "updatedAt": "2026-12-16 10:23:28"
     }
   }
 }
