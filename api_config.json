@@ -1,11 +1,15 @@
 {
-  "apiBase": "https://ids-rice-thunder-lexington.trycloudflare.com",
-  "updatedAt": "2026-12-16 10:53:31",
-  "host": "Rainpsy",
+  "apiBase": "https://planners-ladder-someone-damaged.trycloudflare.com",
+  "updatedAt": "2026-12-17 08:59:49",
+  "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
       "apiBase": "https://ids-rice-thunder-lexington.trycloudflare.com",
       "updatedAt": "2026-12-16 10:53:31"
+    },
+    "RainPsy": {
+      "apiBase": "https://planners-ladder-someone-damaged.trycloudflare.com",
+      "updatedAt": "2026-12-17 08:59:49"
     }
   }
 }
