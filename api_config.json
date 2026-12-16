@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://campaign-zus-src-join.trycloudflare.com",
-  "updatedAt": "2026-12-16 10:24:00",
+  "apiBase": "https://ids-rice-thunder-lexington.trycloudflare.com",
+  "updatedAt": "2026-12-16 10:53:31",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://campaign-zus-src-join.trycloudflare.com",
-      "updatedAt": "2026-12-16 10:24:00"
+      "apiBase": "https://ids-rice-thunder-lexington.trycloudflare.com",
+      "updatedAt": "2026-12-16 10:53:31"
     }
   }
 }
