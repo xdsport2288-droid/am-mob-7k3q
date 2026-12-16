@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://announcements-carnival-polymer-persons.trycloudflare.com",
-  "updatedAt": "2026-12-16 10:10:00",
+  "apiBase": "https://spatial-category-organizer-humanities.trycloudflare.com",
+  "updatedAt": "2026-12-16 10:13:19",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://announcements-carnival-polymer-persons.trycloudflare.com",
-      "updatedAt": "2026-12-16 10:10:00"
+      "apiBase": "https://spatial-category-organizer-humanities.trycloudflare.com",
+      "updatedAt": "2026-12-16 10:13:19"
     }
   }
 }
