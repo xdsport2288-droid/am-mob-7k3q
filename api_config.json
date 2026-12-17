@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://planners-ladder-someone-damaged.trycloudflare.com",
-  "updatedAt": "2026-12-17 08:59:49",
+  "apiBase": "https://wolf-traditional-quit-crm.trycloudflare.com",
+  "updatedAt": "2026-12-17 14:05:24",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-16 10:53:31"
     },
     "RainPsy": {
-      "apiBase": "https://planners-ladder-someone-damaged.trycloudflare.com",
-      "updatedAt": "2026-12-17 08:59:49"
+      "apiBase": "https://wolf-traditional-quit-crm.trycloudflare.com",
+      "updatedAt": "2026-12-17 14:05:24"
     }
   }
 }
