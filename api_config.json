@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-  "updatedAt": "2026-12-18 08:59:11",
-  "host": "RainPsy",
+  "apiBase": "https://api.trycloudflare.com",
+  "updatedAt": "2026-12-18 19:35:42",
+  "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://ids-rice-thunder-lexington.trycloudflare.com",
-      "updatedAt": "2026-12-16 10:53:31"
+      "apiBase": "https://api.trycloudflare.com",
+      "updatedAt": "2026-12-18 19:35:42"
     },
     "RainPsy": {
       "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
