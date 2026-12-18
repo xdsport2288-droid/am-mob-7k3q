@@ -1,7 +1,7 @@
 {
-  "apiBase": "https://partition-admission-governmental-collectables.trycloudflare.com",
-  "updatedAt": "2026-12-18 19:37:17",
-  "host": "Rainpsy",
+  "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
+  "updatedAt": "2026-12-19 04:14:12",
+  "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
       "apiBase": "https://partition-admission-governmental-collectables.trycloudflare.com",
@@ -9,7 +9,7 @@
     },
     "RainPsy": {
       "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-      "updatedAt": "2026-12-18 08:59:11"
+      "updatedAt": "2026-12-19 04:14:12"
     }
   }
 }
