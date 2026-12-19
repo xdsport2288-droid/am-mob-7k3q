@@ -1,6 +1,6 @@
 {
   "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-  "updatedAt": "2026-12-19 22:53:16",
+  "updatedAt": "2026-12-19 22:56:12",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -9,7 +9,7 @@
     },
     "RainPsy": {
       "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-      "updatedAt": "2026-12-19 22:53:16"
+      "updatedAt": "2026-12-19 22:56:12"
     }
   }
 }
