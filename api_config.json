@@ -1,7 +1,7 @@
 {
-  "apiBase": "https://burlington-musical-nation-heat.trycloudflare.com",
-  "updatedAt": "2026-12-19 10:10:19",
-  "host": "Rainpsy",
+  "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
+  "updatedAt": "2026-12-19 10:11:13",
+  "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
       "apiBase": "https://burlington-musical-nation-heat.trycloudflare.com",
@@ -9,7 +9,7 @@
     },
     "RainPsy": {
       "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-      "updatedAt": "2026-12-19 04:14:12"
+      "updatedAt": "2026-12-19 10:11:13"
     }
   }
 }
