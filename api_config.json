@@ -1,7 +1,7 @@
 {
-  "apiBase": "https://vertex-validity-demo-plaza.trycloudflare.com",
-  "updatedAt": "2026-12-19 22:00:22",
-  "host": "Rainpsy",
+  "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
+  "updatedAt": "2026-12-19 22:53:16",
+  "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
       "apiBase": "https://vertex-validity-demo-plaza.trycloudflare.com",
@@ -9,7 +9,7 @@
     },
     "RainPsy": {
       "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-      "updatedAt": "2026-12-19 10:11:13"
+      "updatedAt": "2026-12-19 22:53:16"
     }
   }
 }
