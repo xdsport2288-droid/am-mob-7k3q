@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-  "updatedAt": "2026-12-19 10:11:13",
-  "host": "RainPsy",
+  "apiBase": "https://vertex-validity-demo-plaza.trycloudflare.com",
+  "updatedAt": "2026-12-19 22:00:22",
+  "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://burlington-musical-nation-heat.trycloudflare.com",
-      "updatedAt": "2026-12-19 10:10:19"
+      "apiBase": "https://vertex-validity-demo-plaza.trycloudflare.com",
+      "updatedAt": "2026-12-19 22:00:22"
     },
     "RainPsy": {
       "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
