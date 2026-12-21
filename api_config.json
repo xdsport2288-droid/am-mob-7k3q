@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-  "updatedAt": "2026-12-19 22:56:12",
+  "apiBase": "https://spider-infrared-exports-separate.trycloudflare.com",
+  "updatedAt": "2026-12-22 08:59:05",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-19 22:00:22"
     },
     "RainPsy": {
-      "apiBase": "https://drug-silent-liberty-fly.trycloudflare.com",
-      "updatedAt": "2026-12-19 22:56:12"
+      "apiBase": "https://spider-infrared-exports-separate.trycloudflare.com",
+      "updatedAt": "2026-12-22 08:59:05"
     }
   }
 }
