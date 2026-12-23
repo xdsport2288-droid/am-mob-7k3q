@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://ultra-robots-cruises-roll.trycloudflare.com",
-  "updatedAt": "2026-12-22 13:31:25",
+  "apiBase": "https://fotos-alphabetical-texture-region.trycloudflare.com",
+  "updatedAt": "2026-12-23 09:05:44",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-19 22:00:22"
     },
     "RainPsy": {
-      "apiBase": "https://ultra-robots-cruises-roll.trycloudflare.com",
-      "updatedAt": "2026-12-22 13:31:25"
+      "apiBase": "https://fotos-alphabetical-texture-region.trycloudflare.com",
+      "updatedAt": "2026-12-23 09:05:44"
     }
   }
 }
