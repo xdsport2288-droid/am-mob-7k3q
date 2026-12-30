@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://inquiries-comparative-feeds-winston.trycloudflare.com",
-  "updatedAt": "2026-12-30 09:32:57",
+  "apiBase": "https://medications-lines-reno-tony.trycloudflare.com",
+  "updatedAt": "2026-12-30 09:36:37",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-26 20:31:13"
     },
     "RainPsy": {
-      "apiBase": "https://inquiries-comparative-feeds-winston.trycloudflare.com",
-      "updatedAt": "2026-12-30 09:32:57"
+      "apiBase": "https://medications-lines-reno-tony.trycloudflare.com",
+      "updatedAt": "2026-12-30 09:36:37"
     }
   }
 }
