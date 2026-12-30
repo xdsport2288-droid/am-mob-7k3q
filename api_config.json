@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://ruby-prepare-tuning-featured.trycloudflare.com",
-  "updatedAt": "2026-12-30 09:11:45",
+  "apiBase": "https://bigger-poster-northern-patio.trycloudflare.com",
+  "updatedAt": "2026-12-30 09:15:07",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-26 20:31:13"
     },
     "RainPsy": {
-      "apiBase": "https://ruby-prepare-tuning-featured.trycloudflare.com",
-      "updatedAt": "2026-12-30 09:11:45"
+      "apiBase": "https://bigger-poster-northern-patio.trycloudflare.com",
+      "updatedAt": "2026-12-30 09:15:07"
     }
   }
 }
