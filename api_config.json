@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://merge-ashley-agents-cornwall.trycloudflare.com",
-  "updatedAt": "2026-12-30 09:18:30",
+  "apiBase": "https://millions-pubs-benefit-spell.trycloudflare.com",
+  "updatedAt": "2026-12-30 09:21:59",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-26 20:31:13"
     },
     "RainPsy": {
-      "apiBase": "https://merge-ashley-agents-cornwall.trycloudflare.com",
-      "updatedAt": "2026-12-30 09:18:30"
+      "apiBase": "https://millions-pubs-benefit-spell.trycloudflare.com",
+      "updatedAt": "2026-12-30 09:21:59"
     }
   }
 }
