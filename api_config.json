@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://styles-correction-documented-rain.trycloudflare.com",
-  "updatedAt": "2026-12-30 09:29:27",
+  "apiBase": "https://inquiries-comparative-feeds-winston.trycloudflare.com",
+  "updatedAt": "2026-12-30 09:32:57",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-26 20:31:13"
     },
     "RainPsy": {
-      "apiBase": "https://styles-correction-documented-rain.trycloudflare.com",
-      "updatedAt": "2026-12-30 09:29:27"
+      "apiBase": "https://inquiries-comparative-feeds-winston.trycloudflare.com",
+      "updatedAt": "2026-12-30 09:32:57"
     }
   }
 }
