@@ -1,6 +1,6 @@
 {
-  "apiBase": "https://initiated-luxury-stay-foods.trycloudflare.com",
-  "updatedAt": "2026-12-30 16:03:08",
+  "apiBase": "https://advised-communities-discrete-next.trycloudflare.com",
+  "updatedAt": "2026-12-30 16:06:31",
   "host": "RainPsy",
   "endpoints": {
     "Rainpsy": {
@@ -8,8 +8,8 @@
       "updatedAt": "2026-12-26 20:31:13"
     },
     "RainPsy": {
-      "apiBase": "https://initiated-luxury-stay-foods.trycloudflare.com",
-      "updatedAt": "2026-12-30 16:03:08"
+      "apiBase": "https://advised-communities-discrete-next.trycloudflare.com",
+      "updatedAt": "2026-12-30 16:06:31"
     }
   }
 }
