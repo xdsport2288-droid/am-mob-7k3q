@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://accurate-geek-investor-mistress.trycloudflare.com",
-  "updatedAt": "2026-12-31 09:08:46",
+  "apiBase": "https://api.trycloudflare.com",
+  "updatedAt": "2027-01-01 08:50:20",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://accurate-geek-investor-mistress.trycloudflare.com",
-      "updatedAt": "2026-12-31 09:08:46"
+      "apiBase": "https://api.trycloudflare.com",
+      "updatedAt": "2027-01-01 08:50:20"
     },
     "RainPsy": {
       "apiBase": "https://advised-communities-discrete-next.trycloudflare.com",
