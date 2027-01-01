@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://api.trycloudflare.com",
-  "updatedAt": "2027-01-01 11:24:17",
+  "apiBase": "https://encoding-new-voluntary-championships.trycloudflare.com",
+  "updatedAt": "2027-01-01 11:24:40",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://api.trycloudflare.com",
-      "updatedAt": "2027-01-01 11:24:17"
+      "apiBase": "https://encoding-new-voluntary-championships.trycloudflare.com",
+      "updatedAt": "2027-01-01 11:24:40"
     },
     "RainPsy": {
       "apiBase": "https://advised-communities-discrete-next.trycloudflare.com",
