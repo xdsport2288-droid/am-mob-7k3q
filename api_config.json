@@ -1,11 +1,11 @@
 {
-  "apiBase": "https://counted-shades-basic-advocate.trycloudflare.com",
-  "updatedAt": "2027-01-01 08:51:56",
+  "apiBase": "https://api.trycloudflare.com",
+  "updatedAt": "2027-01-01 11:24:17",
   "host": "Rainpsy",
   "endpoints": {
     "Rainpsy": {
-      "apiBase": "https://counted-shades-basic-advocate.trycloudflare.com",
-      "updatedAt": "2027-01-01 08:51:56"
+      "apiBase": "https://api.trycloudflare.com",
+      "updatedAt": "2027-01-01 11:24:17"
     },
     "RainPsy": {
       "apiBase": "https://advised-communities-discrete-next.trycloudflare.com",
